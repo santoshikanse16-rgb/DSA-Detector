@@ -1,6 +1,6 @@
 import { GoogleGenAI } from "@google/genai";
 
-const ai = new GoogleGenAI({ apiKey: "AIzaSyBfHUJG_uttK-agGhRaUzu9sJt1afDM-pE" });
+const ai = new GoogleGenAI({ apiKey: "API key" });
 
 async function main() {
   const response = await ai.models.generateContent({
